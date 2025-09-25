@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contenido Editable - Mi Sitio Web</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="estilo1.css">
+</head>
+<body>
+  <div id="barra-naranja"></div>
+
+  <header>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+    <div class="container-fluid">
+      <a class="navbar-brand fw-bold text-warning" href="index.html">Mi Sitio Web</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="formularios.html">Formularios</a></li>
+          <li class="nav-item"><a class="nav-link" href="columnas.html">Columnas</a></li>
+          <li class="nav-item"><a class="nav-link" href="transiciones.html">Transiciones</a></li>
+          <li class="nav-item"><a class="nav-link" href="videos.html">Videos</a></li>
+          <li class="nav-item"><a class="nav-link" href="audio.html">Audio</a></li>
+          <li class="nav-item"><a class="nav-link" href="contenido.html">Contenido editable</a></li>
+          <li class="nav-item"><a class="nav-link" href="carta.html">Carta</a></li>
+          <li class="nav-item"><a class="nav-link" href="sistema.html">Biblioteca</a></li>
+          <li class="nav-item"><a class="nav-link" href="sombras.html">Sombras</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
+
+  <main class="container mt-4 pt-2">
+    <section class="seccion">
+  <h1 class="titulo-principal">Contenido Editable</h1>
+
+  <p class="texto">Haz clic en las áreas y edita el contenido. Usa <code>contenteditable</code> para crear secciones editables.</p>
+
+  <div class="mb-3">
+    <div class="p-3 bg-white rounded" contenteditable="true">
+      <h4>Encabezado editable</h4>
+      <p>Este párrafo se puede editar directamente desde el navegador. Ideal para prototipos rápidos.</p>
+    </div>
+  </div>
+
+  <div class="mb-3">
+    <button class="btn btn-outline-secondary" id="guardar">Simular "guardar" (no guarda realmente)</button>
+    <span id="mensaje" class="ms-2 text-success"></span>
+  </div>
+
+  <script>
+    document.getElementById('guardar').addEventListener('click', function() {
+      var contenido = document.querySelector('[contenteditable]').innerHTML;
+      document.getElementById('mensaje').textContent = 'Contenido preparado (simulado).';
+      console.log('Contenido editable:', contenido);
+    });
+  </script>
+</section>
+  </main>
+
+  <footer class="bg-dark text-white text-center py-3 mt-5">
+  <p>&copy; 2025 - Mi Sitio Web | Diseñado por Alejandro Arias Trochez</p>
+</footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
